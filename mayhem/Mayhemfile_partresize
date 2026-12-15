@@ -1,0 +1,9 @@
+project: savantenvs/Ventoy
+target: partresize
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/partresize/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_partresize
+    libfuzzer: true
+    timeout: 5

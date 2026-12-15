@@ -1,0 +1,17 @@
+{
+  "control": [ { "VTOY_DEFAULT_MENU_MODE": "1" }, { "VTOY_MENU_TIMEOUT": "10" }, { "VTOY_DEFAULT_SEARCH_ROOT": "/ISO" }, { "VTOY_MENU_LANGUAGE": "en_US" } ],
+  "control_uefi": [ { "VTOY_SECONDARY_BOOT_MENU": "0" } ],
+  "theme": { "file": ["/ventoy/theme/blur/theme.txt", "/ventoy/theme/dark/theme.txt"], "default_file": 1, "gfxmode": "1920x1080", "display_mode": "GUI", "serial_param": "--unit=0 --speed=9600", "ventoy_left": "5%", "ventoy_top": "95%", "ventoy_color": "#0000ff", "fonts": ["/ventoy/fonts/a.pf2"] },
+  "menu_alias": [ { "image": "/ISO/a.iso", "alias": "Image A" }, { "dir": "/ISO/linux", "alias": "Linux" } ],
+  "menu_tip": { "left": "10%", "top": "81%", "color": "blue", "tips": [ { "image": "/ISO/a.iso", "tip": "tip one" }, { "dir": "/ISO", "tip1": "x", "tip2": "y" } ] },
+  "menu_class": [ { "key": "ubuntu", "class": "ubuntu" }, { "dir": "/ISO/win", "class": "windows" }, { "parent": "/ISO", "class": "p" } ],
+  "auto_install": [ { "image": "/ISO/a.iso", "template": ["/ventoy/a.cfg", "/ventoy/b.cfg"], "autosel": 1, "timeout": 5 }, { "parent": "/ISO", "template": "/ventoy/c.cfg" } ],
+  "persistence": [ { "image": "/ISO/a.iso", "backend": ["/persistence/a.dat"], "autosel": 1 } ],
+  "injection": [ { "image": "/ISO/a.iso", "archive": "/ventoy/inj.tar.gz" }, { "parent": "/ISO", "archive": "/x.tgz" } ],
+  "conf_replace": [ { "iso": "/ISO/a.iso", "org": "/boot/grub/grub.cfg", "new": "/ventoy/grub.cfg", "img": 1 } ],
+  "password": { "bootpwd": "txt#123", "isopwd": "md5#abc", "menupwd": [ { "file": "/ISO/a.iso", "pwd": "txt#1" }, { "parent": "/ISO", "pwd": "md5#salt#2" } ] },
+  "image_list": [ "/ISO/a.iso", "/ISO/b.iso" ],
+  "image_blacklist_legacy": [ "/ISO/c.iso" ],
+  "auto_memdisk": [ "/ISO/small.iso" ],
+  "dud": [ { "image": "/ISO/a.iso", "dud": ["/dud/a.rpm", "/dud/b.iso"] } ]
+}

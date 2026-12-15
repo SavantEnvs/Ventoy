@@ -1,0 +1,9 @@
+project: savantenvs/Ventoy
+target: biso_iso
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/biso_iso/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_biso_iso
+    libfuzzer: true
+    timeout: 5

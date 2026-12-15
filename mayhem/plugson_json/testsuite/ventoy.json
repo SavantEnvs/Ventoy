@@ -1,0 +1,1 @@
+{ "control" : [ { "VTOY_DEFAULT_MENU_MODE" : "1" } ], "theme" : { "file" : "/ventoy/theme/blur/theme.txt", "gfxmode" : "1920x1080" }, "menu_alias" : [ { "image" : "/ISO/a.iso", "alias" : "\u4e2d A" } ] }

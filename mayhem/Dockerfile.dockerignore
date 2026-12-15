@@ -1,0 +1,5 @@
+# Context pruning for mayhem/Dockerfile (paths are relative to the repo root).
+# Keep the whole tree and .git; drop only local build output and editor noise.
+mayhem/out/
+**/*.swp
+**/.DS_Store

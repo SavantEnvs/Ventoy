@@ -1,0 +1,9 @@
+project: savantenvs/Ventoy
+target: vtoy_fuse_iso
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vtoy_fuse_iso/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_vtoy_fuse_iso
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/Ventoy
+target: plugson_json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/plugson_json/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_plugson_json
+    libfuzzer: true
+    timeout: 5

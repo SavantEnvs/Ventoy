@@ -1,0 +1,9 @@
+project: savantenvs/Ventoy
+target: vtoykmod
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/vtoykmod/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_vtoykmod
+    libfuzzer: true
+    timeout: 5
